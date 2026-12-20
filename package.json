@@ -1,0 +1,13 @@
+{
+  "name": "hikmetin-berberi-domino",
+  "version": "1.0.0",
+  "description": "Azərbaycan 101 dominosu - onlayn, səsli söhbətlə",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js && node ptest.js && node itest.js && node utest.js && node unotest.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
